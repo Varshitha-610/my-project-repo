@@ -1,0 +1,6 @@
+cat devops >> aws - copy the devops file without overriding the aws file
+cp - it would replace
+cat -n file_name - it will print the file with line numbers
+head - first 10 lines
+tail - last 10 lines
+sed -n '3,7p' aws - print specific lines
